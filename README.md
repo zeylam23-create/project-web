@@ -35,7 +35,7 @@ Proyek ini dibuat untuk Tugas Proyek mata kuliah **Pemrograman Web Dasar**.
 4. Pilih menu **Import**, pilih `project-web/database.sql`, lalu klik **Import**.
 5. Buka aplikasi di `http://localhost/project-web/`.
 
-> **Penting:** `database.sql` membuat ulang database `db_toko_umkm`. Impor akan mengganti database bernama sama beserta datanya. Cadangkan database terlebih dahulu jika sudah berisi data yang ingin disimpan.
+**Catatan database:** Skrip `database.sql` menghapus dan membuat ulang database `db_toko_umkm` sebelum mengisi data awal. Jika database tersebut telah berisi data, lakukan pencadangan sebelum menjalankan skrip.
 
 ## Akun Demo Admin
 
