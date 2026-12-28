@@ -70,7 +70,3 @@ project-web/
 ├── index.php
 └── README.md
 ```
-
-## Pengumpulan
-
-Kumpulkan source code beserta `database.sql` melalui repositori GitHub atau file ZIP sesuai ketentuan tugas. Sertakan README ini agar proyek dapat dipasang dan diuji di localhost.
